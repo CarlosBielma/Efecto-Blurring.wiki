@@ -1,6 +1,6 @@
 Bienvenidos a la wiki de la actividad Efecto Blurring
 
-* [Código](https://github.com/CarlosBielma/Actividad2.1/wiki/C%C3%B3digo)
+* [Código](https://github.com/CarlosBielma/Efecto-Blurring/wiki/C%C3%B3digo)
 
 * [Resultados](https://github.com/CarlosBielma/Actividad2.1/wiki/Resultados)
 
