@@ -1,5 +1,11 @@
 En la siguientes capturas se aprecia los resultados obtenidos para las cuatro imágenes de prueba, se observa la imagen original, la imagen con el efecto blurring con una ventana de 27x27, 43x43 y 65x65.
 Cabe mencionar que se observó que el número de threads óptimo es de 1 y que en cuanto al tamaño de la máscara para observar el efecto de blurring en promedio es de 43x43, aunque dependiendo de las dimensiones de la imagen se apreciaba para algunas dicho efecto desde la de 27x27.
+# Imagen 1
+![f4](https://user-images.githubusercontent.com/48254222/136640233-0ac1218a-fb3f-43fe-a8b5-ec34d0c91e5c.jpg)
+![f3](https://user-images.githubusercontent.com/48254222/136640234-b7bab03c-38e8-45d1-9ec7-0147903f6053.jpg)
+![f2](https://user-images.githubusercontent.com/48254222/136640235-edb19ed3-f53a-402c-87a0-d09b8fd77634.jpg)
+![f1](https://user-images.githubusercontent.com/48254222/136640238-85f776cb-3b7b-47fd-87e4-12cc861e302a.jpg)
+-images.githubusercontent.com/48254222/136639308-29d06f62-4334-4ff8-aed1-b47b0ead71ac.jpg)
 
 ![f1_f_27](https://user-images.githubusercontent.com/48254222/136639308-29d06f62-4334-4ff8-aed1-b47b0ead71ac.jpg)
 ![f1_f_65](https://user-images.githubusercontent.com/48254222/136639292-a8e31286-e575-4b10-9fc8-6e55c90b7af5.jpg)
