@@ -4,4 +4,4 @@ Bienvenidos a la wiki de la actividad Efecto Blurring
 
 * [Resultados](https://github.com/CarlosBielma/Efecto-Blurring/wiki/Resultados)
 
-* [Excel de datos](https://docs.google.com/spreadsheets/d/1jm6jiUhZJnohepj-Fl9Nr_NbkRiu_7hq/edit?usp=sharing&ouid=117006697038901112914&rtpof=true&sd=true)
+* [Excel de datos](https://docs.google.com/spreadsheets/d/1ZSBdtlDC7a3KjerMo8ZfKylggW4mzL_e/edit?usp=sharing&ouid=117006697038901112914&rtpof=true&sd=true)
