@@ -1,4 +1,7 @@
-En la siguientes capturas se aprecia los resultados obtenidos para las cuatro imágenes de prueba, se observa la imagen original, la imagen en escala de grises, la imagen con el efecto blurring con una ventana de 15x15, 27x27 y 65x65.
+En la siguientes capturas se aprecia los resultados obtenidos para las cuatro imágenes de prueba, se observa la imagen original, la imagen con el efecto blurring con una ventana de 27x27, 43x43 y 65x65.
+Cabe mencionar que se observó que el número de threads óptimo es de 1 y que en cuanto al tamaño de la máscara para observar el efecto de blurring en promedio es de 43x43, aunque dependiendo de las dimensiones de la imagen se apreciaba para algunas dicho efecto desde la de 27x27.
+
+![f1_f_27](https://user-images.githubusercontent.com/48254222/136639308-29d06f62-4334-4ff8-aed1-b47b0ead71ac.jpg)
 ![f1_f_65](https://user-images.githubusercontent.com/48254222/136639292-a8e31286-e575-4b10-9fc8-6e55c90b7af5.jpg)
 ![f1_f_43](https://user-images.githubusercontent.com/48254222/136639294-604083d1-c593-4c08-a699-be60831c8d38.jpg)
 ![f2_f_27](https://user-images.githubusercontent.com/48254222/136639295-a53095f8-bcb9-4863-800d-fda031fa6b30.jpg)
@@ -10,4 +13,3 @@ En la siguientes capturas se aprecia los resultados obtenidos para las cuatro im
 ![f4_f_65](https://user-images.githubusercontent.com/48254222/136639304-174880d9-1dd5-44c3-85d8-bd5fce648be2.jpg)
 ![f4_f_43](https://user-images.githubusercontent.com/48254222/136639305-ae180afe-6b08-4be4-b361-853ef5a4581e.jpg)
 ![f4_f_27](https://user-images.githubusercontent.com/48254222/136639306-68bc31da-2057-4274-a8a6-ee620741b597.jpg)
-![f1_f_27](https://user-images.githubusercontent.com/48254222/136639308-29d06f62-4334-4ff8-aed1-b47b0ead71ac.jpg)
